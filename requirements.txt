@@ -1,1 +1,8 @@
-
+fastapi
+uvicorn
+python-multipart
+openpyxl
+pandas
+httpx
+beautifulsoup4
+google-play-scraper
